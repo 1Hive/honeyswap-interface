@@ -4,7 +4,7 @@
  * The SDK is ESM with modern syntax (class fields, BigInt literals) that this app's webpack 4 / Babel
  * toolchain cannot bundle, and its declarations use template-literal types that TypeScript 3.9 cannot
  * parse. scripts/copy-markee-sdk.js copies the installed, lockfile-pinned bundle to
- * public/markee-sdk.js before start/build, and the browser loads it natively with import().
+ * public/markee-sdk.js at the start of start/build/ipfs-build, and the browser loads it natively with import().
  * Keep these declarations in sync with node_modules/@markee_team/sdk/dist/*.d.ts when upgrading.
  */
 
