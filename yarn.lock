@@ -2789,10 +2789,10 @@
     lodash "^4.17.11"
     ws "^7.2.0"
 
-"@markee_team/sdk@^0.1.0-beta.17":
-  version "0.1.0-beta.17"
-  resolved "https://registry.yarnpkg.com/@markee_team/sdk/-/sdk-0.1.0-beta.17.tgz#7810ecd361b4a5e782f92c05577880070219e31f"
-  integrity sha512-a7d3am12TUWG1m0RGLltEEAPnuG73KAvJEnme7WideJb3DzRWP0BWY9EkX8CKtsoTe40uKB/xU3MNmqYsoH2vg==
+"@markee_team/sdk@^0.1.0-beta.18":
+  version "0.1.0-beta.18"
+  resolved "https://registry.yarnpkg.com/@markee_team/sdk/-/sdk-0.1.0-beta.18.tgz#e106c79c2c8d01ec2be4829de8637db5b8fbe7ed"
+  integrity sha512-7vpg7t6bOy1CbCN/Hkcb+VFNjTnt22FhWy6ZXIGcfCaVHF5qQT1uWopXDIcFvC6BCgp0B6k3vMcMOWL24ePugQ==
 
 "@metamask/eth-json-rpc-provider@^1.0.0":
   version "1.0.1"
